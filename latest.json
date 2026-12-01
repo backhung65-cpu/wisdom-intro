@@ -1,14 +1,14 @@
 {
- "version": "1.13.78",
+ "version": "1.13.79",
  "released": "2026-12-01",
- "notes": "더 안전하게 — 열쇠는 잠그고, 새 판에는 도장을",
+ "notes": "첫 화면에 큰 단추 셋 — 블로그 · 카드뉴스 · 쇼츠",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 90711415,
-   "sha256": "9b3273e43c1edbd3e4e4b920b32dadc5d42742f0e2394634407d36e50c51b96b"
+   "size": 90715142,
+   "sha256": "1e89faf7059a652de7abc7d7aa6f1a6eb66e3b8cfaf30e451aec9cf1b864e611"
   }
  },
- "sig": "380cbc09057ffad8489c62e23e43698312cfa171173a80a56bcfb4fbc67e7b67e088d430ef169d2738a262a24e0aff2978daa7b958cbb2a89f2e5caeeacd9f06"
+ "sig": "d0dd11ed0b304f3deac4ac73c78c37d0033dfc9205355dfbc8de66248a264f8a3ff01e2115adfa9308d0ebc8167016803cb3d3dea97dac2061021c8c4f354601"
 }
