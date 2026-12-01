@@ -1,13 +1,14 @@
 {
- "version": "1.13.77",
+ "version": "1.13.78",
  "released": "2026-12-01",
- "notes": "위즈덤이 매일 찌꺼기를 치웁니다",
+ "notes": "더 안전하게 — 열쇠는 잠그고, 새 판에는 도장을",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 90698904,
-   "sha256": "a0ac9151dc7eb7b3b170f6324c0814717900ba1b7a091f88ef8870d4095abcd4"
+   "size": 90711415,
+   "sha256": "9b3273e43c1edbd3e4e4b920b32dadc5d42742f0e2394634407d36e50c51b96b"
   }
- }
+ },
+ "sig": "380cbc09057ffad8489c62e23e43698312cfa171173a80a56bcfb4fbc67e7b67e088d430ef169d2738a262a24e0aff2978daa7b958cbb2a89f2e5caeeacd9f06"
 }
