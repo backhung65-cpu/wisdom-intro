@@ -1,14 +1,14 @@
 {
- "version": "1.13.79",
- "released": "2026-12-01",
- "notes": "첫 화면에 큰 단추 셋 — 블로그 · 카드뉴스 · 쇼츠",
+ "version": "1.13.80",
+ "released": "2026-12-06",
+ "notes": "처음 쓰시는 분도 혼자 — 쉬워진 처음 준비 · 막히면 AI 가 고칩니다",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 90715142,
-   "sha256": "1e89faf7059a652de7abc7d7aa6f1a6eb66e3b8cfaf30e451aec9cf1b864e611"
+   "size": 90797623,
+   "sha256": "d2091aca073aedd18f3b640d7a681d967f0037e1a4fbd926182a8f151b0d0e5d"
   }
  },
- "sig": "d0dd11ed0b304f3deac4ac73c78c37d0033dfc9205355dfbc8de66248a264f8a3ff01e2115adfa9308d0ebc8167016803cb3d3dea97dac2061021c8c4f354601"
+ "sig": "5679be42d176b40b4cdcc403ee4a70f8bf11c2a1104411b2a1b419ce8b5853a98705c8a0f8495029a89f8cc62784634f97a3533523130b74fa50acb94eed4506"
 }
