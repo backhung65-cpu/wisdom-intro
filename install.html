@@ -78,16 +78,24 @@
   <p>구글 목소리 · 유튜브 올리기 · 홈페이지 공개는 처음에 하지 않으셔도 됩니다. 그 일을 처음 하실 때 WISDOM 이 그때 묻습니다. 쇼츠는 구글 연결 없이도 윈도우 목소리로 만들어집니다.</p>
   <p>로그인이 어려우시면 <b>WISDOM_AI_로그인_안내서.pdf</b> 를 보시거나 <a href="https://open.kakao.com/o/smi51Hqi" target="_blank" rel="noopener">카카오톡 문의방</a>에서 물어보세요.</p>
 
-  <h2 id="mac">맥에서 설치할 때</h2>
-  <p>먼저 내 맥의 칩을 봅니다 — 화면 왼쪽 위  → <b>[이 Mac에 관하여]</b>. <b>'칩: Apple M1 · M2 · M3 · M4 …'</b> 이면 <b>[맥용 내려받기]</b>, <b>'프로세서: Intel …'</b> 이면 <b>[맥용 (인텔) 내려받기]</b> 입니다.</p>
+  <h2 id="mac">맥에서 설치할 때 — 한 줄이면 끝</h2>
+  <p>애플 칩(M1 · M2 · M3 · M4)인지 인텔인지 몰라도 됩니다. 아래 한 줄이 알아서 맞는 것을 받아, 응용 프로그램 폴더에 넣고, 처음 열 때의 경고까지 풀고 엽니다. 관리자 암호도 묻지 않습니다.</p>
   <ol>
-    <li>누르면 <b>'WISDOM-설치-맥.dmg'</b> (인텔은 <b>'WISDOM-설치-맥-인텔.dmg'</b>) 가 바로 받아집니다.</li>
-    <li>받은 <b>.dmg</b> 를 두 번 누르고, 뜬 창에서 <b>WISDOM</b> 을 오른쪽 <b>'응용 프로그램'</b> 폴더로 끌어다 놓습니다.</li>
-    <li>처음 열 때 <b>'확인되지 않은 개발자'</b> 라고 막히면: 응용 프로그램 폴더에서 WISDOM 을 <kbd>control</kbd> 키를 누른 채 누르고 → <b>[열기]</b> → 한 번 더 <b>[열기]</b>.</li>
-    <li>그래도 안 열리면 <b>시스템 설정 → 개인정보 보호 및 보안</b> 맨 아래의 <b>[그래도 열기]</b>.</li>
-    <li>"손상되었기 때문에 열 수 없습니다" 가 나오면 터미널에 이 한 줄을 붙여 넣고 엔터: <code>xattr -cr /Applications/WISDOM.app</code></li>
+    <li><b>터미널을 엽니다</b> — 키보드에서 <kbd>command</kbd> 와 <kbd>스페이스</kbd> 를 함께 누르고, <b>터미널</b> 이라고 친 뒤 <kbd>return</kbd>.</li>
+    <li>아래 <b>[한 줄 복사]</b> 를 누릅니다.
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0">
+        <code id="macline" style="font-size:1.05rem;padding:10px 12px;user-select:all;word-break:break-all">curl -fsSL https://backhung65-cpu.github.io/wisdom-intro/mac.sh | bash</code>
+        <button class="btn solid" type="button" onclick="navigator.clipboard.writeText(document.getElementById('macline').textContent).then(function(){this.textContent='복사했습니다 ✓'}.bind(this))">한 줄 복사</button>
+      </div></li>
+    <li>터미널 창을 한 번 누르고 <kbd>command</kbd> + <kbd>V</kbd> 로 붙여 넣은 뒤 <kbd>return</kbd>.</li>
+    <li>1~5분 기다리면 <b>"설치가 끝났습니다"</b> 가 나오고 WISDOM 이 열립니다. 터미널은 닫으셔도 됩니다.</li>
   </ol>
-  <p>한 번만 하시면 다음부터는 그냥 열립니다. 아직 애플 서명을 받지 않은 새 프로그램이라 생기는 일입니다.</p>
+  <p>다음부터는 응용 프로그램 폴더(또는 Launchpad)의 <b>WISDOM</b> 을 누르시면 됩니다. 새 판은 WISDOM 이 알아서 받습니다. 같은 한 줄을 다시 붙여 넣으면 가장 새 판으로 다시 깔립니다 (회사 자료는 그대로).</p>
+  <details style="margin:12px 0"><summary><b>한 줄이 하는 일 · 직접 받고 싶으시면</b></summary>
+    <p>한 줄은 이 홈페이지의 <a href="mac.sh">mac.sh</a> 를 받아 돌립니다 — 칩 확인 → 설치 파일 받기 → 홈페이지에 적힌 지문(SHA-256)과 맞춰 보기 → 응용 프로그램 폴더에 넣기 → 인터넷에서 받았다는 표시 지우기 → 열기. 누르면 내용을 그대로 읽어 보실 수 있습니다.</p>
+    <p>직접 받으시려면: <a href="https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&amp;export=download&amp;confirm=t">애플 칩용 .dmg</a> · <a href="https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&amp;export=download&amp;confirm=t">인텔용 .dmg</a> (칩은 화면 왼쪽 위  → [이 Mac에 관하여]). 받은 .dmg 를 열어 WISDOM 을 응용 프로그램 폴더로 끌어다 놓고, 처음 열 때 막히면 <b>시스템 설정 → 개인정보 보호 및 보안</b> 맨 아래의 <b>[그래도 열기]</b>. "손상되었기 때문에 열 수 없습니다" 가 나오면 터미널에 <code>xattr -cr /Applications/WISDOM.app</code>.</p>
+  </details>
+  <p>아직 애플 서명을 받지 않은 새 프로그램이라 이런 길을 씁니다. 막히시면 <a href="https://open.kakao.com/o/smi51Hqi" target="_blank" rel="noopener">카카오톡 문의방</a>에 화면을 찍어 보내 주세요.</p>
 
   <h2 id="linux">리눅스에서 설치할 때</h2>
   <p>우분투 22.04 이후 · 64비트(x86_64) 에서 시험했습니다.</p>
@@ -107,7 +115,7 @@
     <div><b>도움</b><a href="install.html">설치 도움말</a><a href="https://open.kakao.com/o/smi51Hqi" target="_blank" rel="noopener">카카오톡 문의</a><a href="mailto:backhung65@gmail.com">메일 보내기</a></div>
     <div><b>약속</b><a href="privacy.html">개인정보 처리방침</a></div>
   </div>
-  <p class="last">© 2026 목회AI연구소 · 백형진 · WISDOM 1.13.80 베타</p>
+  <p class="last">© 2026 목회AI연구소 · 백형진 · WISDOM 1.13.82 베타</p>
 </div></footer>
 </body>
 </html>

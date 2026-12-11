@@ -1,14 +1,32 @@
 {
- "version": "1.13.80",
- "released": "2026-12-06",
- "notes": "처음 쓰시는 분도 혼자 — 쉬워진 처음 준비 · 막히면 AI 가 고칩니다",
+ "version": "1.13.82",
+ "released": "2026-12-12",
+ "notes": "맥은 한 줄로 설치 · 영상 결과 확인이 더 정확해졌습니다",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 90797623,
-   "sha256": "d2091aca073aedd18f3b640d7a681d967f0037e1a4fbd926182a8f151b0d0e5d"
+   "size": 90797972,
+   "sha256": "30320a28478e2519a3701110c45f75dd808ee424998b4ffefeb318b3300370a1"
+  },
+  "mac-arm64": {
+   "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
+   "name": "WISDOM-설치-맥.dmg",
+   "size": 99459316,
+   "sha256": "0d2fcb795d22cc2ed9c6b8c98aabb5b1c2be7eef894284de2880c4acf8eb4e73"
+  },
+  "mac-x64": {
+   "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
+   "name": "WISDOM-설치-맥-인텔.dmg",
+   "size": 100998210,
+   "sha256": "9cf0af0e7eb20b448394306396b4a679f6dcc5623bc7ff530c863b19dcc2edfe"
+  },
+  "linux": {
+   "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
+   "name": "WISDOM-리눅스.tar.gz",
+   "size": 121027641,
+   "sha256": "909937d1ad7be0515c50087407fe0f05e6565aa3c88a9391994c7191c0f909ca"
   }
  },
- "sig": "5679be42d176b40b4cdcc403ee4a70f8bf11c2a1104411b2a1b419ce8b5853a98705c8a0f8495029a89f8cc62784634f97a3533523130b74fa50acb94eed4506"
+ "sig": "116276c1e6f83c14321cc0066b2a863bb38f6a54de835ed47d5db52e524580e64c874d44830ead1e17768f6e225e092260ed54f329e76c3582cdb7f44cb91e0e"
 }
