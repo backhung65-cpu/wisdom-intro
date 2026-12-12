@@ -1,32 +1,32 @@
 {
- "version": "1.13.83",
+ "version": "1.13.84",
  "released": "2026-12-12",
- "notes": "자료 서재 — 실제 책 · 쪽을 근거로 씁니다",
+ "notes": "스킬을 그대로 올려 직원의 일하는 법을 바꿉니다 · 옵시디언과 잇기",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 90838280,
-   "sha256": "9d28a15fd1453c083acfd41b525b848e26d65f5f4aa4ecff37908e480d1dd7e9"
+   "size": 90867763,
+   "sha256": "55e644376f94959b0daafce2cbca7efcd0e084ed031cc1e9fbbe53dcb61a8ad9"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 99498538,
-   "sha256": "93279d488f6c467c26a6d19f8f6608837fa931f5cf111ca9b19481be4fed2da5"
+   "size": 99483410,
+   "sha256": "1d1a49db97f323b66930298fb5e5bb6c616c1cbea509be30eb2a84cb3b6ec5bc"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 101546539,
-   "sha256": "37781a54d2e7ccd923816655b0f90b4053d6a12eeecd18fcc8f84df2f3fd487a"
+   "size": 101584055,
+   "sha256": "36bf4e001b007be0911845679d3f797b84ab7a56c96f59b3e7fc0944ba8748a9"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 121064437,
-   "sha256": "59e0721b615be6aa000bf5e0c251ce00aebc44f26cbf8eec796e90e3fd12cab3"
+   "size": 121104289,
+   "sha256": "658ae638b758744b60830e736b4a5fec0aca1dfd2d69ae07292be6016aa0be43"
   }
  },
- "sig": "0e39b5ddee5ff05434bb38b1186bddcc3c3a732b7ebc44fb20e93ffd27164524bb38001704af112e81420b09948327c510b933ff547270b3545cacac714a3b01"
+ "sig": "70ae20a573e9fabfe00a50a7a2bd1a4485d0ca96774e1b02c1b38d11474078a957051a41bc25950bf052b879e5fb125095979025b50db6e221f8cddf7dd17d0b"
 }
