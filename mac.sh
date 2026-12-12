@@ -59,6 +59,19 @@ osascript -e 'tell application "WISDOM" to quit' >/dev/null 2>&1 || true
 sleep 2
 pkill -x WISDOM >/dev/null 2>&1 || true
 
+# 예전에 받아 꽂아 둔 WISDOM 설치 디스크 — 남아 있으면 맥이 그 사본을 열어 '손상되었습니다' 를 띄운다 (2026-12-12)
+LSREG="/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister"
+for V in /Volumes/*; do
+  if [ -d "$V/WISDOM.app" ] && [ "$V" != "$MNT" ]; then
+    "$LSREG" -u "$V/WISDOM.app" >/dev/null 2>&1 || true
+    hdiutil detach "$V" -quiet -force >/dev/null 2>&1 || true
+  fi
+done
+# 브라우저로 받아 둔 옛 설치 파일은 휴지통으로 (지우지 않는다 — 휴지통에서 되살릴 수 있다)
+for F in "$HOME/Downloads"/WISDOM-설치-맥*.dmg; do
+  [ -f "$F" ] && mv "$F" "$HOME/.Trash/" >/dev/null 2>&1 && echo "예전에 받은 설치 파일을 휴지통으로 옮겼습니다: $(basename "$F")"
+done
+
 DEST="/Applications"
 if [ ! -w "$DEST" ]; then DEST="$HOME/Applications"; mkdir -p "$DEST"; fi
 rm -rf "$DEST/WISDOM.app"
@@ -70,6 +83,8 @@ xattr -dr com.apple.quarantine "$DEST/WISDOM.app" >/dev/null 2>&1 || true
 if ! codesign --verify --deep "$DEST/WISDOM.app" >/dev/null 2>&1; then
   codesign --force --deep --sign - "$DEST/WISDOM.app" >/dev/null 2>&1 || true
 fi
+
+"$LSREG" -f "$DEST/WISDOM.app" >/dev/null 2>&1 || true
 
 say "설치가 끝났습니다. WISDOM 을 엽니다."
 echo "다음부터는 응용 프로그램 폴더(또는 Launchpad)의 WISDOM 을 누르세요. 새 판은 WISDOM 이 알아서 받습니다."

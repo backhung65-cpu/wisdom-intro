@@ -1,32 +1,32 @@
 {
- "version": "1.13.82",
+ "version": "1.13.83",
  "released": "2026-12-12",
- "notes": "맥은 한 줄로 설치 · 영상 결과 확인이 더 정확해졌습니다",
+ "notes": "자료 서재 — 실제 책 · 쪽을 근거로 씁니다",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 90797972,
-   "sha256": "30320a28478e2519a3701110c45f75dd808ee424998b4ffefeb318b3300370a1"
+   "size": 90838280,
+   "sha256": "9d28a15fd1453c083acfd41b525b848e26d65f5f4aa4ecff37908e480d1dd7e9"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 99459316,
-   "sha256": "0d2fcb795d22cc2ed9c6b8c98aabb5b1c2be7eef894284de2880c4acf8eb4e73"
+   "size": 99498538,
+   "sha256": "93279d488f6c467c26a6d19f8f6608837fa931f5cf111ca9b19481be4fed2da5"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 100998210,
-   "sha256": "9cf0af0e7eb20b448394306396b4a679f6dcc5623bc7ff530c863b19dcc2edfe"
+   "size": 101546539,
+   "sha256": "37781a54d2e7ccd923816655b0f90b4053d6a12eeecd18fcc8f84df2f3fd487a"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 121027641,
-   "sha256": "909937d1ad7be0515c50087407fe0f05e6565aa3c88a9391994c7191c0f909ca"
+   "size": 121064437,
+   "sha256": "59e0721b615be6aa000bf5e0c251ce00aebc44f26cbf8eec796e90e3fd12cab3"
   }
  },
- "sig": "116276c1e6f83c14321cc0066b2a863bb38f6a54de835ed47d5db52e524580e64c874d44830ead1e17768f6e225e092260ed54f329e76c3582cdb7f44cb91e0e"
+ "sig": "0e39b5ddee5ff05434bb38b1186bddcc3c3a732b7ebc44fb20e93ffd27164524bb38001704af112e81420b09948327c510b933ff547270b3545cacac714a3b01"
 }
