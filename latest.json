@@ -1,32 +1,32 @@
 {
- "version": "1.13.85",
+ "version": "1.13.86",
  "released": "2026-12-12",
- "notes": "사원 한 벌 — 직원이 무엇을 알고 어떻게 일하는지 한눈에",
+ "notes": "쓰기 전에 먼저 조사합니다",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 90876730,
-   "sha256": "b99b915ae824c7f89400c0cf73dd37a0bd6a17d99dd2cf6a512502ce49fb9c08"
+   "size": 90887707,
+   "sha256": "efbdd68f9c557b3365b98178f95aa97f9a9bd5d06906cbd2b9a6b455c6883227"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 99485844,
-   "sha256": "1986cab5ea19421cd899d32da8a6fc41b4e119e7b96cbf84ed34560d49dd976d"
+   "size": 99484992,
+   "sha256": "6a421426857b15f33ceeee04470d897cc87499ff8620fad039335122ac263b43"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 101580186,
-   "sha256": "224a7ad10192d2f5073b0f800c59e7abd20c2531e0439faf123149afaeffde7a"
+   "size": 101581053,
+   "sha256": "db65472ed2061d6d0b7bba9449c0c058cd6e329d4aab881989cac15428767825"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 121095624,
-   "sha256": "853c5209ff832a4e4646865414726c56bea1d101cc56c50c007feaefabd82cb1"
+   "size": 121121563,
+   "sha256": "6003120924b8724033795073fe5d313075aed75c84e4a171abba924455a5689e"
   }
  },
- "sig": "457d00d0299b1755b6222a99eeb3b1e5c39ca43a27dedfc06f957bf6be70c1c84e276c2c345a13b0a5588109987164c68c71968c103f3e59334eeefb9251d104"
+ "sig": "ccb025e94298fb1e2cef873506f1a6e55bfd91c9bfda9a7317b55ecbfadfc714e4f5c966836850fada1871c420a51bf0f3afb565553d3aeec3d95cfa2d3e8e03"
 }
