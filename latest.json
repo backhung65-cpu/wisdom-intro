@@ -1,32 +1,32 @@
 {
- "version": "1.13.86",
- "released": "2026-12-12",
- "notes": "쓰기 전에 먼저 조사합니다",
+ "version": "1.13.87",
+ "released": "2026-12-13",
+ "notes": "더 튼튼하게 — 안정화 점검",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 90887707,
-   "sha256": "efbdd68f9c557b3365b98178f95aa97f9a9bd5d06906cbd2b9a6b455c6883227"
+   "size": 90897342,
+   "sha256": "06663534ea9de266635f86c6e6d5938839e3a0941c27cb49e49ba67a74e23aff"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 99484992,
-   "sha256": "6a421426857b15f33ceeee04470d897cc87499ff8620fad039335122ac263b43"
+   "size": 99509453,
+   "sha256": "282300067eb15875b8441f742c1aa153800df64181a70c6d629096d9961438be"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 101581053,
-   "sha256": "db65472ed2061d6d0b7bba9449c0c058cd6e329d4aab881989cac15428767825"
+   "size": 101568091,
+   "sha256": "720d953539a17f4700ea91c81b8ce59400d01c49065011d0fb1d0493adea9f13"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 121121563,
-   "sha256": "6003120924b8724033795073fe5d313075aed75c84e4a171abba924455a5689e"
+   "size": 121127531,
+   "sha256": "b276e61cb5ba94097a84f42d3806b46f547495c82c8907f89ac680d8c4c3e1cb"
   }
  },
- "sig": "ccb025e94298fb1e2cef873506f1a6e55bfd91c9bfda9a7317b55ecbfadfc714e4f5c966836850fada1871c420a51bf0f3afb565553d3aeec3d95cfa2d3e8e03"
+ "sig": "0052c12e4ccf5f2f135c0c6f270cbd73a37daf51ade6be0e31877395d54cba668954839dfd2f1f5ecfa280e8b076678f67a4f341fe40b5897cd46dbfd5c9e70c"
 }
