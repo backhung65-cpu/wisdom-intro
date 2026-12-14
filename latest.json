@@ -1,32 +1,32 @@
 {
- "version": "1.13.89",
+ "version": "1.13.90",
  "released": "2026-12-14",
- "notes": "검수원이 아니라 대표로 — 결과물 먼저",
+ "notes": "처음 보는 일도 정식으로 · 창을 닫아도 휴대폰으로",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 90960600,
-   "sha256": "73db4d63448aafe70016b53aa5eefe459fbb8d6232640adfe1ebf269569b73a6"
+   "size": 90980968,
+   "sha256": "70feaf5bda0980090a85170b62c44bea7ef1b3327766b56d67911a1263fc68cc"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 99622290,
-   "sha256": "4911d9f159205e76f2ca5844db34c82ae04ec13a1117bbcaa2b3c9f667e3158b"
+   "size": 99631427,
+   "sha256": "42b7659015f941d3d2ea01f20320115e2964b145072e0ca026a8788e80e039c9"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 101637163,
-   "sha256": "237e19a5c9ffc49b5e114bb8052e9ca3475c7cf45a2fbb929c47c7d3dbd44744"
+   "size": 101663615,
+   "sha256": "5362a3891a2a1018f8e4fbe7a55c85c9dd4a28f57b093cc3b11cde4b78948ccb"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 121190115,
-   "sha256": "c6ee007a02989802f0e680df680cd1a40c45c04475fd0f57f7c5eb112b450a52"
+   "size": 121220166,
+   "sha256": "110ba8383a1571b71cd8fe1da4031e8bc9b5d578d9f6fab6662039c5b741ebf3"
   }
  },
- "sig": "38af092d0a73d3f51feeb0d0edba54731e0fe84fe899cdcd4e7c1be91f899d984a47d1cdbcf510184838a680be9e03ffcd6ec4a8010039d832fc85ae45e33a0b"
+ "sig": "f6fd96cb97f26ff07040bae12bf263e2f64fe044564bb3f0b19c9bf2e958d316ab806f9c8122cd95aeb1c387841fdbd84dba63ad23fbf8ecabb7210e7dd45909"
 }
