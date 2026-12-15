@@ -1,32 +1,32 @@
 {
- "version": "1.13.92",
+ "version": "1.13.93",
  "released": "2026-12-15",
- "notes": "긴 글은 여러 AI 가 장을 나눠 씁니다",
+ "notes": "전자책도 장을 나눠 씁니다",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 91003577,
-   "sha256": "bd2fe63fa5e8fd6ddf74b709afd5c2fadf14e35a556d5113d6c5246b178d4054"
+   "size": 91004089,
+   "sha256": "59054c68df00c45cfaf9a23f446e9068d3fe63602da8b25f37821035ad4a9656"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 99684174,
-   "sha256": "e7a8ff13ff5db5c7e3b2e614b3a63dd98e0bb8605da169cee0a8b3374e692a5e"
+   "size": 99686046,
+   "sha256": "1129be45261e3c65244e0f6d56591dbb9c10f0749e3b21c4e761cff33d529471"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 101710775,
-   "sha256": "cf56102537d235d37816f93f77986851c4cc900f2e220f3e05d52064e344d36a"
+   "size": 101706548,
+   "sha256": "fbd9f6d5f18be8aa4d3a62e6dd5828840d8d356ace3891fea945547ed13d0dea"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 121241370,
-   "sha256": "5af786fbbb6a7d592e7b9e0f960a6dfe9868052683e8870f1c2ef3e19f823f9f"
+   "size": 121240839,
+   "sha256": "9d1338a86fb33bba0aa6fd975946beff3c41f32b46918e2b217ea18da21139ac"
   }
  },
- "sig": "f2ec95773a7666439892d540b16736db82134ac25fe12b376ad209fcd44ce3f3cddeb2695a395fc6240828e7c1a86cf71437b5c498352bad658bd46c0ed9c50e"
+ "sig": "f68720e1414246639d0123fbc6cfa955cff4e12ece08f352da48787fbfc319bb70fde23fd997ccceecb081360241780be02992743b1621b58e82b1fe79d09406"
 }
