@@ -1,32 +1,32 @@
 {
- "version": "1.13.95",
+ "version": "1.13.96",
  "released": "2026-12-15",
- "notes": "두 PC 에서 같은 회사로 이어서 일합니다",
+ "notes": "md 파일을 책처럼 읽습니다 · 두 PC 이어 쓰기를 더 단단하게",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 91025929,
-   "sha256": "d3b2be9d04bd849e12a520708e0a524e3f5e630db0c7fb52ba751117af31fd7c"
+   "size": 91033028,
+   "sha256": "5003fb26324a7d35fb4e912226927b2fe4fd0828648c48e4ffb87abee93324f4"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 99714250,
-   "sha256": "9661a32000bcd47f8f1bb1610616ce30c9a3f4bce5718d6b9dd85b1a5c1fe3cc"
+   "size": 99708554,
+   "sha256": "7221b90a316f0d5de3bce26125d11203fa69dde62512f9b44971b032f9fdb056"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 101714563,
-   "sha256": "a77d639cba129db595c933504c8aeb90a3f17997a27cae6ff672203e5730a1f8"
+   "size": 101725393,
+   "sha256": "98637a51a9760d6f2f35cf127fdb0029f3a20674d724e46dcf1c8cf53764b5f3"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 121260933,
-   "sha256": "78e489a3dcff64889e3594ec5b2a97badcd0d7934d141fc4e1dcb569fc31312c"
+   "size": 121275570,
+   "sha256": "d5cdec1c3377db3bcdcd0fb0dd17b60ccb618fc20531834400201ed8a3059d65"
   }
  },
- "sig": "d0f2f937124cd68a5a896c3f30e7a126e8295308b185301994412a4116f2c100d70ff3590a29778acc776b89b4cc0e2246966419c4f7ae990136b6c301c63401"
+ "sig": "1e57fe080d7662d5f4d28999fdb53455fc0e14a293cd3b9c7b4452be3360193199e9e9b830c8ab9407afca10775c7bf077b34a6db0c54da6ea734437409bd204"
 }
