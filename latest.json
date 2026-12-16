@@ -1,32 +1,32 @@
 {
- "version": "1.13.96",
- "released": "2026-12-15",
- "notes": "md 파일을 책처럼 읽습니다 · 두 PC 이어 쓰기를 더 단단하게",
+ "version": "1.13.97",
+ "released": "2026-12-16",
+ "notes": "md 읽기 화면을 다듬었습니다",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 91033028,
-   "sha256": "5003fb26324a7d35fb4e912226927b2fe4fd0828648c48e4ffb87abee93324f4"
+   "size": 91029968,
+   "sha256": "8c5b659e631e6ba00345dc327db5b3be0298e4b2987044dcc651f8ad0d1b74b9"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 99708554,
-   "sha256": "7221b90a316f0d5de3bce26125d11203fa69dde62512f9b44971b032f9fdb056"
+   "size": 99709327,
+   "sha256": "9aacd5e6b4b53ada423066657df30cca5e31348a84f67faa5c9ce4e121148c6a"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 101725393,
-   "sha256": "98637a51a9760d6f2f35cf127fdb0029f3a20674d724e46dcf1c8cf53764b5f3"
+   "size": 101723981,
+   "sha256": "450e132b9ad258831bd09f7a384914e629ff7f88223c052d5ced441833df5363"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 121275570,
-   "sha256": "d5cdec1c3377db3bcdcd0fb0dd17b60ccb618fc20531834400201ed8a3059d65"
+   "size": 121274735,
+   "sha256": "91ea87d525982ed77cd99ef95c16b6620e645967395eaae4098d53ca8015cb1b"
   }
  },
- "sig": "1e57fe080d7662d5f4d28999fdb53455fc0e14a293cd3b9c7b4452be3360193199e9e9b830c8ab9407afca10775c7bf077b34a6db0c54da6ea734437409bd204"
+ "sig": "be005a0016e5df06832bae8037163568f493f0d6e80562c102a4c270c1b82a841f873e270caf8ebb889bfa3d244167e65ad22a5d94f45395014c5b187615c303"
 }
