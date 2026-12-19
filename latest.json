@@ -1,32 +1,32 @@
 {
- "version": "1.13.98",
+ "version": "1.13.99",
  "released": "2026-12-19",
- "notes": "모든 업무의 결과물을 기본 이상으로 끌어올렸습니다",
+ "notes": "막힌 화면을 캡처해 넣으면 AI 가 읽고 고칠 길을 골라 드립니다",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 105112079,
-   "sha256": "b63c58b83e710a6c6579c8995b061cdb3ca211b158e144acbd8b49673d37b6d2"
+   "size": 105112514,
+   "sha256": "11ed7100d73bbf74351a45fb4df021fa6db7148eb7cfba71673bf9c19344462a"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 113940137,
-   "sha256": "8cc2d65e89797b0d385d013d021bc26d603c650e85ff934a8559e3e8865ee136"
+   "size": 113946607,
+   "sha256": "60ed52fdbe646c195cca69ecef99915aa35cbf04d2d4f7c0ff378b933a2af959"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 115965894,
-   "sha256": "1d840071021e5c381360906f70873f8b39f3798ce401f909789c3cff5ba171e3"
+   "size": 115961774,
+   "sha256": "afcd9b645ecdeeb347f1b1746c6cb9e0b4c3c1efdef244a056fba07048de4e7d"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 135318375,
-   "sha256": "ad1500037db420412187c4a56be719029ca0db497240afb1a6979e9f4e728549"
+   "size": 135324597,
+   "sha256": "991945fb87be7ab75435527f961c1f6f28047328f25810bc6dbf030758071378"
   }
  },
- "sig": "fecbeedfd7561c8fadb3660f3044f92e4ae1737cf20ee6a6158a616e1602ce1c5a3f79b7c53920abc05ae647ed41b2de7378e643f5f008a1f9fd5e3412b07407"
+ "sig": "163e13245e7bec33fe537f2d5dda119f2f1511e2f5ba79699e7f653acf09182ca512d394b59d3c1e00840efc43d2b331bf44923683dabd98aadd4c49800c360b"
 }
