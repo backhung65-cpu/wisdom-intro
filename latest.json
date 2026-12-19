@@ -1,32 +1,32 @@
 {
- "version": "1.13.97",
- "released": "2026-12-16",
- "notes": "md 읽기 화면을 다듬었습니다",
+ "version": "1.13.98",
+ "released": "2026-12-19",
+ "notes": "모든 업무의 결과물을 기본 이상으로 끌어올렸습니다",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 91029968,
-   "sha256": "8c5b659e631e6ba00345dc327db5b3be0298e4b2987044dcc651f8ad0d1b74b9"
+   "size": 105112079,
+   "sha256": "b63c58b83e710a6c6579c8995b061cdb3ca211b158e144acbd8b49673d37b6d2"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 99709327,
-   "sha256": "9aacd5e6b4b53ada423066657df30cca5e31348a84f67faa5c9ce4e121148c6a"
+   "size": 113940137,
+   "sha256": "8cc2d65e89797b0d385d013d021bc26d603c650e85ff934a8559e3e8865ee136"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 101723981,
-   "sha256": "450e132b9ad258831bd09f7a384914e629ff7f88223c052d5ced441833df5363"
+   "size": 115965894,
+   "sha256": "1d840071021e5c381360906f70873f8b39f3798ce401f909789c3cff5ba171e3"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 121274735,
-   "sha256": "91ea87d525982ed77cd99ef95c16b6620e645967395eaae4098d53ca8015cb1b"
+   "size": 135318375,
+   "sha256": "ad1500037db420412187c4a56be719029ca0db497240afb1a6979e9f4e728549"
   }
  },
- "sig": "be005a0016e5df06832bae8037163568f493f0d6e80562c102a4c270c1b82a841f873e270caf8ebb889bfa3d244167e65ad22a5d94f45395014c5b187615c303"
+ "sig": "fecbeedfd7561c8fadb3660f3044f92e4ae1737cf20ee6a6158a616e1602ce1c5a3f79b7c53920abc05ae647ed41b2de7378e643f5f008a1f9fd5e3412b07407"
 }
