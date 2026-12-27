@@ -1,32 +1,32 @@
 {
- "version": "1.13.99",
- "released": "2026-12-19",
- "notes": "막힌 화면을 캡처해 넣으면 AI 가 읽고 고칠 길을 골라 드립니다",
+ "version": "1.13.100",
+ "released": "2026-12-27",
+ "notes": "설치가 막히던 자리를 고쳤고, 칸 하나에 일도 물음도 적으시면 됩니다",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 105112514,
-   "sha256": "11ed7100d73bbf74351a45fb4df021fa6db7148eb7cfba71673bf9c19344462a"
+   "size": 105113036,
+   "sha256": "9a36a147fdba6438468319515a09c183cd154288f8ae98eee2b963de1ea0d2b7"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 113946607,
-   "sha256": "60ed52fdbe646c195cca69ecef99915aa35cbf04d2d4f7c0ff378b933a2af959"
+   "size": 114237529,
+   "sha256": "db05ac93b358aa1c43969eeb8642dff45b8e2184c96c9c77cbb2a43042bff5d2"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 115961774,
-   "sha256": "afcd9b645ecdeeb347f1b1746c6cb9e0b4c3c1efdef244a056fba07048de4e7d"
+   "size": 116359788,
+   "sha256": "d55bc8985537dd1e939ea0524f5d34761cfb58041b260082b85d70059f78ab04"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 135324597,
-   "sha256": "991945fb87be7ab75435527f961c1f6f28047328f25810bc6dbf030758071378"
+   "size": 135686948,
+   "sha256": "aa65c3737b6bc3e0c442035a0e683107da653484abd94f25ffd8c25d61a8634c"
   }
  },
- "sig": "163e13245e7bec33fe537f2d5dda119f2f1511e2f5ba79699e7f653acf09182ca512d394b59d3c1e00840efc43d2b331bf44923683dabd98aadd4c49800c360b"
+ "sig": "12c4eba0f9fc2ac82865696b2bccd09512876c4ffa4f8d821985126a51cd7dfa0e69f0bc83867674e50499524c4de0ab4303f3681a5a301a285eb86261255302"
 }
