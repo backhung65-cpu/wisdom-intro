@@ -24,6 +24,7 @@ if [ "$(uname -m)" = "arm64" ] || [ "$(sysctl -n sysctl.proc_translated 2>/dev/n
 fi
 if [ "$CHIP" = "arm" ]; then KEY="mac-arm64"; ID="$ID_ARM"; NAME="애플 칩"; else KEY="mac-x64"; ID="$ID_INTEL"; NAME="인텔"; fi
 say "WISDOM 설치를 시작합니다 — 이 맥은 '$NAME' 입니다."
+echo "암호를 묻지 않습니다. 글자와 막대가 흘러가도 정상입니다 — '설치가 끝났습니다' 가 나올 때까지 기다려 주세요."
 
 TMP="$(mktemp -d)"
 MNT="$TMP/mnt"
@@ -88,4 +89,5 @@ fi
 
 say "설치가 끝났습니다. WISDOM 을 엽니다."
 echo "다음부터는 응용 프로그램 폴더(또는 Launchpad)의 WISDOM 을 누르세요. 새 판은 WISDOM 이 알아서 받습니다."
-open "$DEST/WISDOM.app"
+open "$DEST/WISDOM.app" || echo "WISDOM 이 바로 열리지 않으면 Launchpad 에서 WISDOM 을 눌러 주세요. 막히면 시스템 설정 → 개인정보 보호 및 보안 → 맨 아래 [그래도 열기]."
+echo "이 터미널 창은 닫으셔도 됩니다."
