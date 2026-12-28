@@ -1,32 +1,32 @@
 {
- "version": "1.13.100",
- "released": "2026-12-27",
- "notes": "설치가 막히던 자리를 고쳤고, 칸 하나에 일도 물음도 적으시면 됩니다",
+ "version": "1.13.101",
+ "released": "2026-12-28",
+ "notes": "켜자마자 새 판을 묻고, 앱 디자인이 사양서대로 나옵니다",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 105113036,
-   "sha256": "9a36a147fdba6438468319515a09c183cd154288f8ae98eee2b963de1ea0d2b7"
+   "size": 105152443,
+   "sha256": "94f6e6432f26a11380d01fe494818372dbf779cad4943a754540988716ee631a"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 114237529,
-   "sha256": "db05ac93b358aa1c43969eeb8642dff45b8e2184c96c9c77cbb2a43042bff5d2"
+   "size": 114294513,
+   "sha256": "cb59763b0b0a49e2c7513c4085de3f22dabcd82f40c8ce0e65fab4a603908c07"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 116359788,
-   "sha256": "d55bc8985537dd1e939ea0524f5d34761cfb58041b260082b85d70059f78ab04"
+   "size": 116410975,
+   "sha256": "e90891244b7f86c166b9fc33150924b7a374ca4d06a2025cbe54df834a26263a"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 135686948,
-   "sha256": "aa65c3737b6bc3e0c442035a0e683107da653484abd94f25ffd8c25d61a8634c"
+   "size": 135719774,
+   "sha256": "b0806796216ba7a35b258c565810dbf952063fdfc9be91be66e2f5fc3849c932"
   }
  },
- "sig": "12c4eba0f9fc2ac82865696b2bccd09512876c4ffa4f8d821985126a51cd7dfa0e69f0bc83867674e50499524c4de0ab4303f3681a5a301a285eb86261255302"
+ "sig": "18a5ee5d105d85904445fa37960db5e53e8fd9699f9ba43aeaea4eb92c2239d920d6752c01e3c900f14e001b466712e5ad9687db5e8f98b1fcdd787694cb6a01"
 }
