@@ -1,32 +1,14 @@
 {
- "version": "1.13.101",
- "released": "2026-12-28",
- "notes": "켜자마자 새 판을 묻고, 앱 디자인이 사양서대로 나옵니다",
+ "version": "1.13.102",
+ "released": "2026-12-30",
+ "notes": "aside 준비를 WISDOM 이 스스로 합니다",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 105152443,
-   "sha256": "94f6e6432f26a11380d01fe494818372dbf779cad4943a754540988716ee631a"
-  },
-  "mac-arm64": {
-   "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
-   "name": "WISDOM-설치-맥.dmg",
-   "size": 114294513,
-   "sha256": "cb59763b0b0a49e2c7513c4085de3f22dabcd82f40c8ce0e65fab4a603908c07"
-  },
-  "mac-x64": {
-   "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
-   "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 116410975,
-   "sha256": "e90891244b7f86c166b9fc33150924b7a374ca4d06a2025cbe54df834a26263a"
-  },
-  "linux": {
-   "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
-   "name": "WISDOM-리눅스.tar.gz",
-   "size": 135719774,
-   "sha256": "b0806796216ba7a35b258c565810dbf952063fdfc9be91be66e2f5fc3849c932"
+   "size": 105153587,
+   "sha256": "9b7374854754f739647bc6a51710162514876fb5d4080745f20ab19f1e4f3589"
   }
  },
- "sig": "18a5ee5d105d85904445fa37960db5e53e8fd9699f9ba43aeaea4eb92c2239d920d6752c01e3c900f14e001b466712e5ad9687db5e8f98b1fcdd787694cb6a01"
+ "sig": "f2f97c98aed829bea7ff2639869b87808f1a11ce6619e3f4df22c9e6be84d30ee0b1df27cb317271f19f9bbe20a32acce69a7782e37d4d2a87e77b015a272008"
 }
