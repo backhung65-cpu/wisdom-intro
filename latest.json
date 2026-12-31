@@ -1,14 +1,14 @@
 {
- "version": "1.13.102",
- "released": "2026-12-30",
- "notes": "aside 준비를 WISDOM 이 스스로 합니다",
+ "version": "1.13.103",
+ "released": "2026-12-31",
+ "notes": "다시 고치기는 고칠 수 있는 것만 — 헛도는 시간을 줄였습니다",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 105153587,
-   "sha256": "9b7374854754f739647bc6a51710162514876fb5d4080745f20ab19f1e4f3589"
+   "size": 105154207,
+   "sha256": "0e48cc015338b8d4a0147718321fb0d190d61e007456966b9e1441045f1b9a84"
   }
  },
- "sig": "f2f97c98aed829bea7ff2639869b87808f1a11ce6619e3f4df22c9e6be84d30ee0b1df27cb317271f19f9bbe20a32acce69a7782e37d4d2a87e77b015a272008"
+ "sig": "58c96442d750c47995f92a1c9baf1c1798beb757e4bea65aebe28211ee4ab0af7ba65ea17c0a1fccb4c8e6dd8be2817348e8fc0432ef701991239ce5b73d0c08"
 }
