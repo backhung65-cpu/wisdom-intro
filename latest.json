@@ -1,32 +1,32 @@
 {
- "version": "1.13.105",
- "released": "2027-01-01",
- "notes": "남은 시간은 크게, 받은 것은 그림 카드로",
+ "version": "1.13.106",
+ "released": "2027-01-02",
+ "notes": "처음 준비는 한 단계씩, 'aside 로 올리기'",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 105159234,
-   "sha256": "bf704a2ebb7cf755e9831c64e74ffa8edbb56cf75723e29973bad394e96f15c4"
+   "size": 105162467,
+   "sha256": "d433d54178054b2e4a6799aa31eff0528dbbf974d3c4476dbdd60377d8660a9b"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 114261437,
-   "sha256": "0088c94b784bdd1143fe7036146c5302565067ac6a381fa52578c67789864e1a"
+   "size": 114260224,
+   "sha256": "effc1795c17656e56db3fa7fe97ff382c16f1ddbed6b8f012e1784896d77d811"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 116411090,
-   "sha256": "f1c9e3be45eace108eee2c1a0aa8a1cc7f7a6926866665f5f21355d7708cb7e0"
+   "size": 116412569,
+   "sha256": "da3d00e6977b4c81f4e51bc4a0be1e5e2d29c9061c49306f534110e26920051d"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 135724938,
-   "sha256": "55291a170838caae52572f5ebebedf5b348c197951916d48adfda33c95bdb228"
+   "size": 135724616,
+   "sha256": "bdc1a2d32ab3c762ad8ed8c19a2f375d751bc3df64a91ea4fad8339ec62b9cfc"
   }
  },
- "sig": "cd50a5587dc3b203499f13d576cbe7a781098b828585ff97a723dd6e64bcd090396ef2e7e45bf9fbbd65105bfce1700ccdcf0efc111515efbd049e19d549630d"
+ "sig": "25896b5b4397005d6da81f6180c4ec4d3778262621bc059c70bea9291f187f5a6aacb72144c249bf163a6fa9995cf8b0950c21cc640aae2085ff023acc638e06"
 }
