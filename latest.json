@@ -1,32 +1,32 @@
 {
- "version": "1.13.104",
+ "version": "1.13.105",
  "released": "2027-01-01",
- "notes": "글씨 · 단추는 크게, 파일은 창 어디에 놓아도",
+ "notes": "남은 시간은 크게, 받은 것은 그림 카드로",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 105152470,
-   "sha256": "9f601880415b81b073d011e3202d4fe120bdd546a50fbb0792d4b15e3dd7e402"
+   "size": 105159234,
+   "sha256": "bf704a2ebb7cf755e9831c64e74ffa8edbb56cf75723e29973bad394e96f15c4"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 114263059,
-   "sha256": "1400734ce4c8607020e7e55dfec1cff3dd32714284ffd2888f06a20fe9bd6778"
+   "size": 114261437,
+   "sha256": "0088c94b784bdd1143fe7036146c5302565067ac6a381fa52578c67789864e1a"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 116409931,
-   "sha256": "00b0c35bc980d9129637df94eb96509ebba6603c8ab0d8dbbdc2fbfc9ff9d3ef"
+   "size": 116411090,
+   "sha256": "f1c9e3be45eace108eee2c1a0aa8a1cc7f7a6926866665f5f21355d7708cb7e0"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 135725147,
-   "sha256": "a302ac32c27d604677647a8c3291857f3c1d34aa151b23885a3bb75c1da38950"
+   "size": 135724938,
+   "sha256": "55291a170838caae52572f5ebebedf5b348c197951916d48adfda33c95bdb228"
   }
  },
- "sig": "31aafabf2b5c8804f18949edfcda7be4150d9dee110936f10b1b08e9a8a06490003ed3fc1bb5a936278df22f947d8bcc4c8a6485166558c88dacfffa78017f08"
+ "sig": "cd50a5587dc3b203499f13d576cbe7a781098b828585ff97a723dd6e64bcd090396ef2e7e45bf9fbbd65105bfce1700ccdcf0efc111515efbd049e19d549630d"
 }
