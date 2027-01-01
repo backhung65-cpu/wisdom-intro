@@ -1,32 +1,32 @@
 {
- "version": "1.13.103",
- "released": "2026-12-31",
- "notes": "다시 고치기는 고칠 수 있는 것만 — 헛도는 시간을 줄였습니다",
+ "version": "1.13.104",
+ "released": "2027-01-01",
+ "notes": "글씨 · 단추는 크게, 파일은 창 어디에 놓아도",
  "files": {
   "windows": {
    "url": "https://drive.usercontent.google.com/download?id=1d7oSPId6u_Uf9_UKz-gIl1HQLFb8VxtD&export=download&confirm=t",
    "name": "WISDOM-설치-윈도우.exe",
-   "size": 105154207,
-   "sha256": "0e48cc015338b8d4a0147718321fb0d190d61e007456966b9e1441045f1b9a84"
+   "size": 105152470,
+   "sha256": "9f601880415b81b073d011e3202d4fe120bdd546a50fbb0792d4b15e3dd7e402"
   },
   "mac-arm64": {
    "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
    "name": "WISDOM-설치-맥.dmg",
-   "size": 114266545,
-   "sha256": "c7565e4faefb0439fb9dbf9973a382133613c549c19eb39369a2a988b5e8d80b"
+   "size": 114263059,
+   "sha256": "1400734ce4c8607020e7e55dfec1cff3dd32714284ffd2888f06a20fe9bd6778"
   },
   "mac-x64": {
    "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
    "name": "WISDOM-설치-맥-인텔.dmg",
-   "size": 116401067,
-   "sha256": "28380735d54a9c1cc03cfc4f4c69188365f84daebf9788ac4d5b0d713fce8cdc"
+   "size": 116409931,
+   "sha256": "00b0c35bc980d9129637df94eb96509ebba6603c8ab0d8dbbdc2fbfc9ff9d3ef"
   },
   "linux": {
    "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
    "name": "WISDOM-리눅스.tar.gz",
-   "size": 135730090,
-   "sha256": "24f307e8b2f82e7bedd622371ad7218be2936b672a1c339e91cd48d4fd5a3119"
+   "size": 135725147,
+   "sha256": "a302ac32c27d604677647a8c3291857f3c1d34aa151b23885a3bb75c1da38950"
   }
  },
- "sig": "3cbfc495903623f2608ba1f51d319ccc222842f49a64870ac86ecd6a606bbed5c79c67e477695b7ba8dd6b4053e780c4be2d60a21038c6a4c1ea4732f8f98906"
+ "sig": "31aafabf2b5c8804f18949edfcda7be4150d9dee110936f10b1b08e9a8a06490003ed3fc1bb5a936278df22f947d8bcc4c8a6485166558c88dacfffa78017f08"
 }
