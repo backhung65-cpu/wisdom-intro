@@ -8,7 +8,25 @@
    "name": "WISDOM-설치-윈도우.exe",
    "size": 105154207,
    "sha256": "0e48cc015338b8d4a0147718321fb0d190d61e007456966b9e1441045f1b9a84"
+  },
+  "mac-arm64": {
+   "url": "https://drive.usercontent.google.com/download?id=1N2-mMfaHMxg8HVjrvZX5VrRnIuP4RFy9&export=download&confirm=t",
+   "name": "WISDOM-설치-맥.dmg",
+   "size": 114266545,
+   "sha256": "c7565e4faefb0439fb9dbf9973a382133613c549c19eb39369a2a988b5e8d80b"
+  },
+  "mac-x64": {
+   "url": "https://drive.usercontent.google.com/download?id=1jWQ5K6unzf87TFseXKDonnCIFrvl4HJV&export=download&confirm=t",
+   "name": "WISDOM-설치-맥-인텔.dmg",
+   "size": 116401067,
+   "sha256": "28380735d54a9c1cc03cfc4f4c69188365f84daebf9788ac4d5b0d713fce8cdc"
+  },
+  "linux": {
+   "url": "https://drive.usercontent.google.com/download?id=1G4w0XSQneakXwANMDuXqgMqlIocNkkys&export=download&confirm=t",
+   "name": "WISDOM-리눅스.tar.gz",
+   "size": 135730090,
+   "sha256": "24f307e8b2f82e7bedd622371ad7218be2936b672a1c339e91cd48d4fd5a3119"
   }
  },
- "sig": "58c96442d750c47995f92a1c9baf1c1798beb757e4bea65aebe28211ee4ab0af7ba65ea17c0a1fccb4c8e6dd8be2817348e8fc0432ef701991239ce5b73d0c08"
+ "sig": "3cbfc495903623f2608ba1f51d319ccc222842f49a64870ac86ecd6a606bbed5c79c67e477695b7ba8dd6b4053e780c4be2d60a21038c6a4c1ea4732f8f98906"
 }
